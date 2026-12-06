@@ -3,6 +3,8 @@
 **Exura.js** is a reactive JavaScript micro-framework: modules, state, effects and rendering — without the bulk of large frameworks.
 Part of the **Exura series** — the power of a modern reactive framework in a single, super-light script.
 
+> **Lore:** docs and how to work on Exura — [realms/exura](https://github.com/devneet-id/lore/tree/main/realms/exura) · members: [LAWS.md](https://github.com/devneet-id/lore/blob/main/LAWS.md)
+
 ## ✨ Key Features
 
 - ⚙️ **Modules** — `Exura.module(function name() {…})` registers a module; the `<exura-name>` tag is its view and `name()` runs it.
