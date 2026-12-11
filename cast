@@ -79,6 +79,8 @@ Chanter::cast('build', function() {
 
     $source = $CRAFTER_SPARK_DISTRIBUTE;
     $source = Weaver::bind($source, 'VERSION', VERSION);
+    // one line ending on every OS (a Windows checkout has CRLF), then collapse blank lines
+    $source = str_replace("\r\n", "\n", $source);
     $source = str_replace("\n\n", "\n", $source);
     
     if (Chanter::spell('min') == 'true') {
